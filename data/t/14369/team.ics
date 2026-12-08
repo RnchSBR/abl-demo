@@ -133,4 +133,18 @@ SUMMARY:Московские Витязи ДЮБЛ — Ruina 0:20
 DESCRIPTION:HARD\, тур 6
 LOCATION:Россия\, Москва\, 2-я Магистральная улица\, 16А
 END:VEVENT
+BEGIN:VEVENT
+UID:abl-game-165994@abl-demo
+DTSTAMP:20261213T150000Z
+DTSTART:20261213T150000Z
+DTEND:20261213T163000Z
+SUMMARY:Московские Витязи ДЮБЛ — Бурые рыси
+DESCRIPTION:HARD\, тур 7
+LOCATION:Россия\, Москва\, 2-я Магистральная улица\, 16А
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Игра ABL через 2 часа
+END:VALARM
+END:VEVENT
 END:VCALENDAR
