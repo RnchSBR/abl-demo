@@ -273,13 +273,8 @@ UID:abl-game-165998@abl-demo
 DTSTAMP:20261220T124000Z
 DTSTART:20261220T124000Z
 DTEND:20261220T141000Z
-SUMMARY:Rent Motors Team — Московские Витязи ДЮБЛ
+SUMMARY:Rent Motors Team — Московские Витязи ДЮБЛ 100:61
 DESCRIPTION:HARD\, тур 8
 LOCATION:Россия\, Москва\, 2-я Магистральная улица\, 16А
-BEGIN:VALARM
-TRIGGER:-PT2H
-ACTION:DISPLAY
-DESCRIPTION:Игра ABL через 2 часа
-END:VALARM
 END:VEVENT
 END:VCALENDAR
