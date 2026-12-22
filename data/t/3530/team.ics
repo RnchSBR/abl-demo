@@ -169,4 +169,18 @@ SUMMARY:СПАО «ИНГОССТРАХ» — ВРМО Team 57:66
 DESCRIPTION:SLAM\, тур 8
 LOCATION:Россия\, Москва\, Зелёный проспект\, 10Б
 END:VEVENT
+BEGIN:VEVENT
+UID:abl-game-166172@abl-demo
+DTSTAMP:20261226T081000Z
+DTSTART:20261226T081000Z
+DTEND:20261226T094000Z
+SUMMARY:СПАО «ИНГОССТРАХ» — Школьный Спортивный Клуб "Академия Чемпионов 58"
+DESCRIPTION:SLAM\, тур 9
+LOCATION:Россия\, Москва\, Зелёный проспект\, 10Б
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Игра ABL через 2 часа
+END:VALARM
+END:VEVENT
 END:VCALENDAR
